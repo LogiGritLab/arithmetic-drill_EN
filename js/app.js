@@ -63,7 +63,7 @@ const wrongCountEl = document.getElementById('wrongCount');
 const streakCountEl = document.getElementById('streakCount');
 const resetBtn = document.getElementById('resetBtn');
 
-const INPUT_HINT_IDLE = 'Click the answer box to type.';
+const INPUT_HINT_IDLE = '';
 const INPUT_HINT_ACTIVE = 'Type numbers and press Enter.';
 
 // State
