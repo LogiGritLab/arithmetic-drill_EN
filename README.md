@@ -1,6 +1,6 @@
 # Arithmetic Drill
 
-🌐 **Online Practice:** [https://logigritlab.github.io/math-tools/](https://logigritlab.github.io/math-tools/)
+🌐 **Online Practice:** [https://logigritlab.github.io/arithmetic-drill_EN/](https://logigritlab.github.io/arithmetic-drill_EN/)
 
 ## 📖 About
 Arithmetic Drill is a free online arithmetic practice website for elementary school students.
