@@ -9,11 +9,166 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+
+<!-- LOGIGRIT:HEAD:START -->
+<link rel="canonical" href="https://logigritlab.github.io/arithmetic-drill_EN/">
+<link rel="alternate" hreflang="en" href="https://logigritlab.github.io/arithmetic-drill_EN/">
+<link rel="alternate" hreflang="ja" href="https://logigritlab.github.io/arithmetic-drill_JP/">
+<style>
+.lg-brand-bar {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  padding: 6px 13px; margin-bottom: 10px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1.5px solid rgba(100, 116, 139, 0.28);
+  border-radius: 999px; font-size: 0.78rem;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+html[data-lg-theme="dark"] .lg-brand-bar,
+html[data-theme="dark"] .lg-brand-bar { background: rgba(28, 35, 51, 0.92); border-color: #334155; }
+.lg-brand-home { display: inline-flex; align-items: center; gap: 5px; font-weight: 800; color: #1d4ed8; text-decoration: none; }
+html[data-lg-theme="dark"] .lg-brand-home,
+html[data-theme="dark"] .lg-brand-home { color: #93c5fd; }
+.lg-brand-home:hover { text-decoration: underline; }
+.lg-brand-right { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.lg-pill-btn {
+  appearance: none; display: inline-flex; align-items: center; gap: 4px;
+  padding: 3px 10px; border-radius: 999px;
+  border: 1.5px solid rgba(100, 116, 139, 0.35);
+  background: rgba(248, 250, 252, 0.9); color: #1e293b;
+  font-size: 0.75rem; font-weight: 700; text-decoration: none; cursor: pointer;
+  transition: all 0.15s ease;
+}
+.lg-pill-btn:hover { border-color: #1d4ed8; color: #1d4ed8; }
+html[data-lg-theme="dark"] .lg-pill-btn,
+html[data-theme="dark"] .lg-pill-btn { background: #242d42; color: #e2e8f0; border-color: #475569; }
+
+.lg-guide {
+  margin: 16px auto 0; padding: 11px 15px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1.5px solid rgba(100, 116, 139, 0.25);
+  border-radius: 14px; font-size: 0.83rem; line-height: 1.7; color: #475569; text-align: left;
+}
+html[data-lg-theme="dark"] .lg-guide,
+html[data-theme="dark"] .lg-guide { background: #1c2333; border-color: #334155; color: #cbd5e1; }
+.lg-guide summary { cursor: pointer; font-weight: 800; color: #0f172a; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+html[data-lg-theme="dark"] .lg-guide summary,
+html[data-theme="dark"] .lg-guide summary { color: #f1f5f9; }
+.lg-guide summary::after { content: "＋"; color: #1d4ed8; font-weight: 900; }
+.lg-guide[open] summary::after { content: "－"; }
+.lg-guide-body { margin-top: 9px; padding-top: 9px; border-top: 1px dashed rgba(100, 116, 139, 0.3); }
+.lg-guide-body p { margin: 0 0 6px; }
+.lg-guide-body ul { margin: 0; padding-left: 18px; }
+
+.lg-portal-footer {
+  margin: 16px auto 0; padding: 14px 16px;
+  border-top: 1.5px dashed rgba(128, 128, 128, 0.35);
+  text-align: center; font-size: 0.82rem; line-height: 1.6;
+}
+.lg-portal-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 8px; }
+.lg-portal-btn {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 6px 13px; border-radius: 999px;
+  border: 1.5px solid rgba(29, 78, 216, 0.35);
+  background: rgba(239, 246, 255, 0.92); color: #1e3a8a;
+  font-weight: 700; text-decoration: none; transition: background 0.15s ease, color 0.15s ease;
+}
+.lg-portal-btn:hover { background: #1d4ed8; color: #ffffff; border-color: #1d4ed8; }
+.lg-portal-btn.is-sub { background: rgba(255, 255, 255, 0.88); color: #334155; border-color: rgba(100, 116, 139, 0.35); }
+.lg-portal-btn.is-sub:hover { background: #334155; color: #ffffff; border-color: #334155; }
+html[data-lg-theme="dark"] .lg-portal-btn.is-sub,
+html[data-theme="dark"] .lg-portal-btn.is-sub { background: #242d42; color: #e2e8f0; border-color: #475569; }
+
+.lg-memo-toolbar { display: flex; justify-content: flex-end; margin-bottom: 8px; }
+.lg-memo-wrap {
+  margin: 10px 0 14px; border: 1.5px dashed #4f46e5; border-radius: 12px;
+  background: rgba(248, 250, 252, 0.9); overflow: hidden;
+}
+html[data-lg-theme="dark"] .lg-memo-wrap { background: #161d2b; border-color: #818cf8; }
+.lg-memo-head {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;
+  padding: 6px 10px; border-bottom: 1px solid rgba(100, 116, 139, 0.25); font-size: 0.76rem;
+}
+.lg-memo-canvas { display: block; width: 100%; height: 150px; touch-action: none; cursor: crosshair; }
+.lg-memo-canvas.is-eraser { cursor: cell; }
+
+html[data-lg-theme="dark"] {
+  --paper: #141821 !important;
+  --paper-edge: #1e2534 !important;
+  --grid: rgba(148, 163, 184, 0.12) !important;
+  --line: #2e374b !important;
+  --line-strong: #475569 !important;
+  --ink: #eef2ff !important;
+  --muted: #94a3b8 !important;
+  --blue-pen: #60a5fa !important;
+  --blue-soft: rgba(96, 165, 250, 0.16) !important;
+  --blue-light: rgba(96, 165, 250, 0.14) !important;
+  --teal: #2dd4bf !important;
+  --teal-soft: rgba(45, 212, 191, 0.15) !important;
+  --ok: #4ade80 !important;
+  --ok-soft: rgba(74, 222, 128, 0.14) !important;
+  --ng: #f87171 !important;
+  --ng-soft: rgba(248, 113, 113, 0.14) !important;
+  --gold: #fbbf24 !important;
+  --gold-soft: rgba(251, 191, 36, 0.15) !important;
+}
+html[data-lg-theme="dark"] body { background: #141821 !important; color: #eef2ff !important; }
+html[data-lg-theme="dark"] .bg-pattern { opacity: 0.35; }
+html[data-lg-theme="dark"] .card,
+html[data-lg-theme="dark"] .controls,
+html[data-lg-theme="dark"] .stat,
+html[data-lg-theme="dark"] .top-bar,
+html[data-lg-theme="dark"] .nav-tabs,
+html[data-lg-theme="dark"] .formula-display,
+html[data-lg-theme="dark"] .formula-banner,
+html[data-lg-theme="dark"] .hint-box,
+html[data-lg-theme="dark"] .lab-controls,
+html[data-lg-theme="dark"] .lab-summary,
+html[data-lg-theme="dark"] .vertical-solution-panel,
+html[data-lg-theme="dark"] .modal-card,
+html[data-lg-theme="dark"] .modal-stat,
+html[data-lg-theme="dark"] .right-answer-header {
+  background: #1c2333 !important;
+  color: #eef2ff !important;
+  border-color: #334155 !important;
+}
+html[data-lg-theme="dark"] .choice-btn,
+html[data-lg-theme="dark"] .key,
+html[data-lg-theme="dark"] .chip:not(.active),
+html[data-lg-theme="dark"] .btn-ghost,
+html[data-lg-theme="dark"] .btn-tool:not(.active),
+html[data-lg-theme="dark"] .icon-btn:not(.active),
+html[data-lg-theme="dark"] .tool-btn:not(.active),
+html[data-lg-theme="dark"] .menu-toggle-btn,
+html[data-lg-theme="dark"] .answer-area {
+  background: #242d42 !important;
+  color: #eef2ff !important;
+  border-color: #475569 !important;
+}
+html[data-lg-theme="dark"] .choice-btn.is-correct { background: rgba(74, 222, 128, 0.18) !important; border-color: #4ade80 !important; }
+html[data-lg-theme="dark"] .choice-btn.is-wrong { background: rgba(248, 113, 113, 0.18) !important; border-color: #f87171 !important; }
+html[data-lg-theme="dark"] .exp-title { color: #eef2ff !important; }
+html[data-lg-theme="dark"] .card.is-vertical-layout .workspace { background-color: rgba(30, 41, 59, 0.85) !important; }
+html[data-lg-theme="dark"] .graph-frame,
+html[data-lg-theme="dark"] .graph-choice-preview { filter: brightness(0.93); }
+
+</style>
+<!-- LOGIGRIT:HEAD:END -->
 </head>
 <body>
   <div class="bg-pattern" aria-hidden="true"></div>
 
   <div class="app">
+<!-- LOGIGRIT:BRAND:START -->
+<div class="lg-brand-bar">
+  <a class="lg-brand-home" href="https://logigritlab.github.io/en/">← LogiGrit Lab (EN)</a>
+  <div class="lg-brand-right">
+    <a class="lg-pill-btn" href="https://logigritlab.github.io/arithmetic-drill_JP/">🇯🇵 日本語</a>
+    <button type="button" class="lg-pill-btn" id="lgDarkToggle" title="ダークモード切替 / Dark Mode">🌙</button>
+  </div>
+</div>
+<!-- LOGIGRIT:BRAND:END -->
+
     <header class="header">
       <div class="header-text">
         <h1>
@@ -121,8 +276,47 @@
     </main>
 
     <p class="footer-note">✎ You can answer using either the numpad or your keyboard.</p>
+<!-- LOGIGRIT:FOOTER:START -->
+<details class="lg-guide">
+  <summary>📖 How to Use This Arithmetic Practice Tool</summary>
+  <div class="lg-guide-body"><p>Practice addition, subtraction, multiplication, and division from 1-digit to 3-digit problems directly in your browser. No sign-up or installation is required.</p><ul><li>Choose an operation and digit level from the menu above.</li><li>Answer with either the on-screen numpad or your keyboard.</li><li>For structured visual workbooks with 10-frames and column addition, explore the LogiGrit Math catalog below.</li></ul></div>
+</details>
+<nav class="lg-portal-footer" aria-label="LogiGrit Lab Navigation">
+  <div>Created by <strong>LogiGrit Math</strong> (LogiGrit Lab)</div>
+  <div class="lg-portal-links">
+    <a class="lg-portal-btn" href="https://logigritlab.github.io/en/">🏠 LogiGrit Lab Home</a>
+    <a class="lg-portal-btn is-sub" href="https://logigritlab.github.io/en/#tools">📐 More Free Tools</a>
+    <a class="lg-portal-btn is-sub" href="https://logigritlab.github.io/en/#books">📘 Workbooks &amp; Puzzles</a>
+    <a class="lg-portal-btn is-sub" href="https://logigritlab.github.io/arithmetic-drill_JP/">🇯🇵 日本語版</a>
+  </div>
+</nav>
+<!-- LOGIGRIT:FOOTER:END -->
+
   </div>
 
 <script src="js/app.js"></script>
+
+<!-- LOGIGRIT:SCRIPT:START -->
+<script>
+(function() {
+  const KEY = 'logigrit_dark_mode';
+  const btn = document.getElementById('lgDarkToggle');
+  function apply(dark) {
+    document.documentElement.setAttribute('data-lg-theme', dark ? 'dark' : 'light');
+    if (btn) btn.textContent = dark ? '☀️' : '🌙';
+  }
+  let isDark = false;
+  try { isDark = localStorage.getItem(KEY) === '1'; } catch (e) {}
+  apply(isDark);
+  if (btn) {
+    btn.addEventListener('click', () => {
+      isDark = !isDark;
+      apply(isDark);
+      try { localStorage.setItem(KEY, isDark ? '1' : '0'); } catch (e) {}
+    });
+  }
+})();
+</script>
+<!-- LOGIGRIT:SCRIPT:END -->
 </body>
 </html>
